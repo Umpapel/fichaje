@@ -412,7 +412,7 @@ function abrirFoto() {
   ver('p-foto');
   programarSalida(90);
   if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { errorCamara({ name: 'SecurityError' }); return; }
-  navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user', width: { ideal: 960 } }, audio: false })
+  navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user'}, audio: false })
     .then(function (s) {
       stream = s;
       $('video').srcObject = s;
